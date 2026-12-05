@@ -30,7 +30,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q TFT_AI_Coach_Android_Project.zip -d project
+          unzip -q .github/workflows/TFT_AI_Coach_Android_Project.zip -d project
           ROOT=$(dirname "$(find project -name settings.gradle.kts -print -quit)")
           echo "PROJECT_ROOT=$ROOT" >> "$GITHUB_ENV"
 
